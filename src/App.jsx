@@ -5,6 +5,7 @@ import TechStack from './components/TechStack';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
 import Contact from './components/Contact';
+import BackToTop from './components/BackToTop';
 
 const currentYear = new Date().getFullYear();
 
@@ -32,6 +33,7 @@ function App() {
               </div>
             </footer>
 
+            <BackToTop />
           </div>
         </div>
       </div>
