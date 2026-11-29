@@ -37,16 +37,16 @@ export default function Hero() {
           </div>
           
           {/* Botones de acción */}
-          <div className="flex gap-4">
+          <div className="flex flex-wrap gap-4">
             <a 
               href="#projects"
-              className="flex min-w-[140px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 sm:h-12 sm:px-5 bg-[var(--color-primary)] text-white text-sm font-bold leading-normal tracking-[0.015em] hover:brightness-110 hover:shadow-[0_0_15px_rgba(43,140,238,0.4)] transition-all" 
+              className="flex flex-1 sm:flex-none cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 sm:min-w-[140px] sm:h-12 sm:px-5 bg-[var(--color-primary)] text-white text-sm font-bold leading-normal tracking-[0.015em] hover:brightness-110 hover:shadow-[0_0_15px_rgba(43,140,238,0.4)] transition-all" 
             >
               <span className="truncate">Ver Proyectos</span>
             </a>
             <a 
               href="#contact"
-              className="flex min-w-[140px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 sm:h-12 sm:px-5 border border-white/20 text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-white/5 transition-all" 
+              className="flex flex-1 sm:flex-none cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 sm:min-w-[140px] sm:h-12 sm:px-5 border border-white/20 text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-white/5 transition-all" 
             >
               <span className="truncate">Contactar</span>
             </a>

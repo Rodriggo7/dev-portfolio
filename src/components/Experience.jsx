@@ -15,9 +15,9 @@ export default function Experience() {
             {experience.map((exp, index) => (
               <div key={index} className="relative">
                 <div className={`absolute -left-[37px] top-1 size-4 rounded-full border-4 border-[#111418] ${index === 0 ? 'bg-[var(--color-primary)]' : 'bg-white/20'}`}></div>
-                <div className="flex justify-between items-start mb-1 flex-col sm:flex-row sm:items-center">
-                  <h3 className="text-lg font-bold">{exp.role}</h3>
-                  <span className={`text-xs font-bold px-2 py-1 rounded mt-1 sm:mt-0 ${index === 0 ? 'text-[var(--color-primary)] bg-[var(--color-primary)]/10' : 'text-gray-500 bg-white/5'}`}>
+                <div className="flex justify-between items-start mb-1 flex-col sm:flex-row sm:items-center gap-1">
+                  <h3 className="min-w-0 text-lg font-bold">{exp.role}</h3>
+                  <span className={`shrink-0 whitespace-nowrap text-xs font-bold px-2 py-1 rounded mt-1 sm:mt-0 ${index === 0 ? 'text-[var(--color-primary)] bg-[var(--color-primary)]/10' : 'text-gray-500 bg-white/5'}`}>
                     {exp.date}
                   </span>
                 </div>
@@ -38,9 +38,9 @@ export default function Experience() {
             {education.map((edu, index) => (
               <div key={index} className="relative">
                 <div className={`absolute -left-[37px] top-1 size-4 rounded-full border-4 border-[#111418] ${index === 0 ? 'bg-[var(--color-primary)]' : 'bg-white/20'}`}></div>
-                <div className="flex justify-between items-start mb-1 flex-col sm:flex-row sm:items-center">
-                  <h3 className="text-lg font-bold">{edu.degree}</h3>
-                  <span className={`text-xs font-bold px-2 py-1 rounded mt-1 sm:mt-0 ${index === 0 ? 'text-[var(--color-primary)] bg-[var(--color-primary)]/10' : 'text-gray-500 bg-white/5'}`}>
+                <div className="flex justify-between items-start mb-1 flex-col sm:flex-row sm:items-center gap-1">
+                  <h3 className="min-w-0 text-lg font-bold">{edu.degree}</h3>
+                  <span className={`shrink-0 whitespace-nowrap text-xs font-bold px-2 py-1 rounded mt-1 sm:mt-0 ${index === 0 ? 'text-[var(--color-primary)] bg-[var(--color-primary)]/10' : 'text-gray-500 bg-white/5'}`}>
                     {edu.date}
                   </span>
                 </div>

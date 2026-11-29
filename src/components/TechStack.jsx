@@ -6,23 +6,23 @@ export default function TechStack() {
       <h2 className="text-white text-[28px] font-bold leading-tight tracking-[-0.015em] mb-10 text-center md:text-left">
         Tech Stack
       </h2>
-      
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
-        {stack.map((tech, index) => (
-          <div 
-            key={index} 
-            className="group flex flex-col items-center p-6 bg-[var(--color-surface)] border border-white/5 rounded-xl hover:border-[var(--color-primary)]/50 transition-all duration-300 h-full min-h-[140px]"
+
+      <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+        {stack.map((tech) => (
+          <div
+            key={tech.name}
+            className="group flex min-h-[150px] flex-col items-center rounded-xl border border-white/5 bg-[var(--color-surface)] p-4 transition-all duration-300 hover:border-[var(--color-primary)]/50 md:p-6"
           >
             {/* Contenedor del ícono */}
-            <div className="flex-1 flex items-center justify-center mb-3">
-              <span className="material-symbols-outlined text-[56px] text-gray-500 transition-all duration-300 group-hover:scale-110 group-hover:text-[var(--color-primary)]">
+            <div className="mb-3 flex flex-1 items-center justify-center">
+              <span className="material-symbols-outlined text-[48px] text-gray-500 transition-all duration-300 group-hover:scale-110 group-hover:text-[var(--color-primary)] md:text-[56px]">
                 {tech.icon}
               </span>
             </div>
-            
+
             {/* Contenedor del texto */}
-            <div className="h-10 flex items-center justify-center">
-              <span className="text-sm font-semibold text-gray-400 group-hover:text-[var(--color-primary)] transition-colors text-center leading-tight">
+            <div className="flex min-h-10 items-center justify-center">
+              <span className="break-words text-center text-xs font-semibold leading-snug text-gray-400 transition-colors group-hover:text-[var(--color-primary)] sm:text-sm">
                 {tech.name}
               </span>
             </div>

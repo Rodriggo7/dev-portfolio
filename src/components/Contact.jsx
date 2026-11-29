@@ -55,7 +55,7 @@ export default function Contact() {
                 <span className="size-10 rounded-lg bg-white/5 flex items-center justify-center">
                   <span className="material-symbols-outlined">location_on</span>
                 </span>
-                <span className="font-medium">{personalInfo.location} (Remoto / Presencial)</span>
+                <span className="min-w-0 break-words font-medium">{personalInfo.location}</span>
               </div>
               <div className="flex gap-4 pt-4">
                 <a href={personalInfo.github} target="_blank" rel="noopener noreferrer" className="size-10 rounded-lg border border-white/10 flex items-center justify-center hover:bg-[var(--color-primary)] hover:border-[var(--color-primary)] transition-all">

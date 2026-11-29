@@ -1,6 +1,6 @@
 export default function Header() {
   return (
-    <header className="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-white/10 px-4 md:px-10 py-3 mb-8">
+    <header className="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-white/10 px-4 lg:px-10 py-3 mb-8">
       <div className="flex items-center gap-4 text-white">
         <div className="size-4 text-[var(--color-primary)]">
           <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
@@ -10,8 +10,8 @@ export default function Header() {
         <h2 className="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Rodrigo Rivera</h2>
       </div>
       
-      <div className="hidden md:flex flex-1 justify-end gap-8">
-        <nav className="flex items-center gap-9">
+      <div className="hidden md:flex flex-1 justify-end gap-4 lg:gap-8">
+        <nav className="flex items-center gap-4 lg:gap-9">
           <a className="text-white text-sm font-medium leading-normal hover:text-[var(--color-primary)] transition-colors" href="#about">Sobre mí</a>
           <a className="text-white text-sm font-medium leading-normal hover:text-[var(--color-primary)] transition-colors" href="#stack">Stack</a>
           <a className="text-white text-sm font-medium leading-normal hover:text-[var(--color-primary)] transition-colors" href="#projects">Proyectos</a>
