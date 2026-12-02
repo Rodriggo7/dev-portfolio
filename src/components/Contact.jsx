@@ -42,7 +42,7 @@ export default function Contact() {
           <div>
             <h2 className="text-white text-3xl font-bold mb-4">Trabajemos juntos</h2>
             <p className="text-gray-400 mb-8 max-w-sm">
-              Actualmente estoy buscando mi primera oportunidad profesional en IT. Ya sea que tengas una consulta o simplemente quieras saludar, ¡intentaré responderte lo antes posible!
+              {personalInfo.contactIntro}
             </p>
             <div className="space-y-6">
               <a className="flex items-center gap-4 text-gray-300 hover:text-[var(--color-primary)] transition-colors" href={`mailto:${personalInfo.email}`}>

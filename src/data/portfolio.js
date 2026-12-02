@@ -7,6 +7,14 @@ export const personalInfo = {
   linkedin: "https://linkedin.com/in/rodrigo-lucero-dev",
   about:
     "Desarrollador Full Stack orientado a Backend, con experiencia en una plataforma SaaS multi-tenant en .NET 8 (Clean Architecture, JWT con RBAC, integración de la API de Anthropic y Docker) y proyectos full stack con el stack MERN y PostgreSQL. Trabajo con herramientas de desarrollo asistido por IA, revisando y entendiendo el código que produzco. Mis 6 años en atención al cliente y gestión administrativa me aportaron comunicación, organización y resolución de problemas para integrarme rápidamente a equipos de desarrollo.",
+  contactIntro:
+    "Actualmente estoy abierto a nuevas oportunidades profesionales en desarrollo Backend o Full Stack. Ya sea que tengas una propuesta, una consulta o simplemente quieras saludar, ¡intentaré responderte lo antes posible!",
+  focusAreas: [
+    { icon: "terminal", label: "Lógica Backend & APIs REST" },
+    { icon: "architecture", label: "Clean Architecture & CQRS" },
+    { icon: "database", label: "Bases de Datos SQL & NoSQL" },
+    { icon: "design_services", label: "Integración UI/UX" },
+  ],
 };
 
 export const stack = [

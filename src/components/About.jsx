@@ -19,22 +19,14 @@ export default function About() {
             Áreas de Enfoque
           </h3>
           <ul className="space-y-4">
-            <li className="flex items-center gap-3 text-sm text-gray-300">
-              <span className="material-symbols-outlined text-[var(--color-primary)]">terminal</span>
-              <span>Lógica Backend & APIs REST</span>
-            </li>
-            <li className="flex items-center gap-3 text-sm text-gray-300">
-              <span className="material-symbols-outlined text-[var(--color-primary)]">architecture</span>
-              <span>Arquitecturas Limpias (MVC)</span>
-            </li>
-            <li className="flex items-center gap-3 text-sm text-gray-300">
-              <span className="material-symbols-outlined text-[var(--color-primary)]">database</span>
-              <span>Bases de Datos SQL & NoSQL</span>
-            </li>
-            <li className="flex items-center gap-3 text-sm text-gray-300">
-              <span className="material-symbols-outlined text-[var(--color-primary)]">design_services</span>
-              <span>Integración UI/UX</span>
-            </li>
+            {personalInfo.focusAreas.map((area) => (
+              <li key={area.label} className="flex items-center gap-3 text-sm text-gray-300">
+                <span className="material-symbols-outlined text-[var(--color-primary)]" aria-hidden="true">
+                  {area.icon}
+                </span>
+                <span>{area.label}</span>
+              </li>
+            ))}
           </ul>
         </div>
       </div>
